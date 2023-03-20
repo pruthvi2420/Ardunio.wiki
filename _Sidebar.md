@@ -1,0 +1,1 @@
+Here we present a simple Arduino-based RF-controlled robot that can be driven remotely. This robot can be built very quickly on a small budget. The RF remote control provides the advantage of a good controlling range (up to 100 meters with proper antennae) besides being omnidirectional.
